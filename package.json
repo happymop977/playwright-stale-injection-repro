@@ -1,0 +1,12 @@
+{
+  "name": "playwright-stale-injection-repro",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install-browser": "playwright install chromium",
+    "test": "node repro.js"
+  },
+  "dependencies": {
+    "playwright": "1.61.1"
+  }
+}
